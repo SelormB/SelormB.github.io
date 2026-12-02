@@ -237,7 +237,7 @@
       <a class="btn" href="mailto:othnielbuaka@gmail.com">Email me</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>8</b><small>Sole-author methods projects with open code, 2026</small></div>
+      <div class="stat"><b>4</b><small>Sole-author methods preprints, 2026</small></div>
       <div class="stat"><b>200+</b><small>Companies analyzed as a business analyst</small></div>
       <div class="stat"><b>3+ yrs</b><small>Statistical consulting for researchers across disciplines</small></div>
       <div class="stat"><b>14.5M</b><small>Records in my largest modeling project</small></div>
@@ -284,7 +284,7 @@
 
 <section id="research">
   <div class="wrap">
-    <div class="sec-head"><div class="kick" style="color:var(--teal)">Featured research</div><h2>Methods research</h2><p>Eight sole-author statistical methods projects from 2026, all with open code; four have public preprints. They span missing data, survival analysis, forecasting, survey statistics, and machine learning, and are run on high-performance computing clusters with CPUs and GPUs.</p></div>
+    <div class="sec-head"><div class="kick" style="color:var(--teal)">Featured research</div><h2>Methods research</h2><p>Five sole-author statistical methods projects from 2026, all with open code; four have public preprints. They are developed and tested on large national datasets and on high-performance computing clusters.</p></div>
     <div class="feat">
 
       <article class="paper c-coral">
@@ -351,54 +351,6 @@
         </div>
       </article>
 
-      <article class="paper c-teal">
-        <div class="band"></div>
-        <div class="body">
-          <span class="tag">Forecasting · Calibration · GPU</span>
-          <h3>Missing Forecasts and Surge-Time Calibration in the CDC FluSight, COVID-19 and RSV Forecast Hubs</h3>
-          <p>Do missing team submissions, which may be missing not at random, harm CDC's ensemble forecasts? Teams do skip more around epidemic peaks and holidays, but the median ensemble barely changes. The real failure is overconfidence during surges.</p>
-          <ul>
-            <li>In the fastest-rising weeks, the official flu ensemble's 95% intervals covered the outcome only 69% of the time.</li>
-            <li>A real-time interval rescaling, learned only from past weeks, raised surge 95% coverage to about 0.83 and improved surge-week WIS by about 8%, including on as-reported (vintage) data.</li>
-            <li>The fix did not carry over to COVID-19 or RSV; a widening-only version keeps the flu gain without harming them.</li>
-          </ul>
-          <div class="nums"><span>18.2M quantile rows</span><span>132 models · 95 rounds</span><span>Alpine A100 GPU</span></div>
-          <div class="foot"><a class="pill" href="https://github.com/SelormB/flusight-missing-forecasts">Code &amp; results</a></div>
-        </div>
-      </article>
-
-      <article class="paper c-coral">
-        <div class="band"></div>
-        <div class="body">
-          <span class="tag">Survival analysis · Genomics · GPU</span>
-          <h3>Nonparametric Competing Risks with a Missing Cause of Death in TCGA</h3>
-          <p>A strictly nonparametric method for cancer survival data where the cause of death is unknown for 12–24% of deaths. A self-consistency EM shares each unknown-cause death between cancer and other causes, with other-cause mortality anchored to U.S. life tables through a time-varying multiplier.</p>
-          <ul>
-            <li>Censoring unknown causes understated cancer mortality in simulation and in all three cancers (LUSC, LUAD, HNSC); the EM removed the bias.</li>
-            <li>A permutation-based genome-wide screen of ~17,000 genes kept false discovery control whatever the missing-cause model, and the EM found up to three times as many prognostic genes as censoring.</li>
-            <li>Competing-risks random survival forests trained on EM multiple imputations.</li>
-          </ul>
-          <div class="nums"><span>27,000 simulated datasets</span><span>~17,000 genes</span><span>Python (JAX) + R</span></div>
-          <div class="foot"><a class="pill" href="https://github.com/SelormB/tcga-cr-missing-cause">Code &amp; results</a></div>
-        </div>
-      </article>
-
-      <article class="paper c-amber wide">
-        <div class="band"></div>
-        <div class="body">
-          <span class="tag">Survey statistics · Rare-event prediction · HPC</span>
-          <h3>Survey-Weighted Calibrated Knowledge Distillation (SW-CKD) for a Rare Outcome</h3>
-          <p>An alternative to class weights and resampling for rare outcomes: a tree-based teacher is trained first, and a sparse lasso logistic student learns from its calibrated probabilities, with survey weights, strata and PSUs respected throughout. Applied to adult suicide attempts in NSDUH (0.63% weighted prevalence).</p>
-          <ul>
-            <li>On held-out 2023 data, the distilled student reached AUROC 0.931–0.932, matching or beating its teachers.</li>
-            <li>Imbalance fixes over-predicted risk 40–60-fold and had negative net benefit; the student stayed calibrated.</li>
-            <li>A plasmode simulation showed the gain is a rare-event effect: clearest at 0.5–1% prevalence, reversing for tree-shaped truths at 5–10%.</li>
-          </ul>
-          <div class="nums"><span>139,524 adults</span><span>3,000 plasmode replications</span><span>Purdue Anvil GPU</span></div>
-          <div class="foot"><a class="pill" href="https://github.com/SelormB/sw-ckd-nsduh">Code &amp; results</a></div>
-        </div>
-      </article>
-
       <article class="paper c-plum wide">
         <div class="band"></div>
         <div class="body">
@@ -423,6 +375,24 @@
   <div class="wrap">
     <div class="sec-head"><div class="kick" style="color:var(--plum)">Applied projects</div><h2>Statistics across fields</h2><p>Machine learning, time series, multivariate, regression, and qualitative work across health, economics, organizations, and education.</p></div>
     <div class="proj">
+      <div class="pc b-teal">
+        <div class="meta">Forecasting · Calibration · GPU</div>
+        <h3>Missing Forecasts &amp; Surge-Time Calibration in CDC Forecast Hubs</h3>
+        <p>Tested whether missing team submissions harm CDC's FluSight ensemble. They barely do; the real problem is overconfidence in surges, when 95% intervals covered only 69% of outcomes. A real-time interval rescaling raised that to about 0.83 and improved surge-week WIS by about 8% for flu, but not for COVID-19 or RSV.</p>
+        <a class="more" href="https://github.com/SelormB/flusight-missing-forecasts">View repository →</a>
+      </div>
+      <div class="pc b-coral">
+        <div class="meta">Survival analysis · Genomics · GPU</div>
+        <h3>Competing Risks with a Missing Cause of Death (TCGA)</h3>
+        <p>A nonparametric EM for cancer survival when 12–24% of causes of death are unknown, with other-cause mortality anchored to U.S. life tables. It removed the bias from censoring and found up to three times as many prognostic genes in a genome-wide screen. Tested on 27,000 simulated datasets.</p>
+        <a class="more" href="https://github.com/SelormB/tcga-cr-missing-cause">View repository →</a>
+      </div>
+      <div class="pc b-amber">
+        <div class="meta">Survey statistics · Rare events · HPC</div>
+        <h3>Survey-Weighted Calibrated Knowledge Distillation (SW-CKD)</h3>
+        <p>A sparse logistic student distilled from a tree-based teacher, with survey design respected throughout, applied to adult suicide attempts in NSDUH (139,524 adults). It reached AUROC about 0.93 and stayed calibrated, while class weights and resampling over-predicted risk 40–60-fold.</p>
+        <a class="more" href="https://github.com/SelormB/sw-ckd-nsduh">View repository →</a>
+      </div>
       <div class="pc b-indigo">
         <div class="meta">Econometrics · Time series</div>
         <h3>Food Security &amp; Macroeconomics</h3>
@@ -514,9 +484,6 @@
     <div class="pubgroup">
       <h3 style="background:var(--indigo-s);color:var(--indigo)">In preparation</h3>
       <div class="pub">Buaka, S. (2026). <i>STAR: A Sensitivity-Analysis Framework for Off-Policy Evaluation When Mobile Health Rewards Are Missing Not at Random.</i><span class="m"><a href="https://github.com/SelormB/STAR-mnar-ope/blob/main/paper/STAR_paper.pdf">paper</a> · <a href="https://github.com/SelormB/STAR-mnar-ope">code</a></span></div>
-      <div class="pub">Buaka, S. (2026). <i>Missing Forecasts and Surge-Time Interval Rescaling in the CDC FluSight, COVID-19 and RSV Forecast Hubs.</i><span class="m"><a href="https://github.com/SelormB/flusight-missing-forecasts">code &amp; results</a></span></div>
-      <div class="pub">Buaka, S. (2026). <i>Nonparametric Competing Risks with a Missing Cause of Death: EM, Genome-Wide Screening and Machine Learning in TCGA.</i><span class="m"><a href="https://github.com/SelormB/tcga-cr-missing-cause">code &amp; results</a></span></div>
-      <div class="pub">Buaka, S. (2026). <i>Survey-Weighted Calibrated Knowledge Distillation (SW-CKD) for a Rare Outcome: Adult Suicide Attempt in NSDUH 2021–2023.</i><span class="m"><a href="https://github.com/SelormB/sw-ckd-nsduh">code &amp; results</a></span></div>
       <div class="pub">Merchant, W., Buaka, S., et al. (2026). <i>Machine Learning Methods for Structurally Complex Branching Survey Data.</i></div>
       <div class="pub">Powell, E., Buaka, S., &amp; Heacox, D. (2026). <i>The Weight of the Room: A Narrative Inquiry into the Perceived Culture of Strength Training Spaces Among Perimenopausal Women.</i></div>
     </div>
