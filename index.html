@@ -284,7 +284,7 @@
 
 <section id="research">
   <div class="wrap">
-    <div class="sec-head"><div class="kick" style="color:var(--teal)">Featured research</div><h2>Methods research</h2><p>Six sole-author statistical methods projects from 2026, all with open code; four have public preprints. They are developed and tested on large national datasets and on high-performance computing clusters.</p></div>
+    <div class="sec-head"><div class="kick" style="color:var(--teal)">Featured research</div><h2>Methods research</h2><p>Seven sole-author statistical methods projects from 2026, all with open code; four have public preprints. They are developed and tested on large national datasets and on high-performance computing clusters.</p></div>
     <div class="feat">
 
       <article class="paper c-coral">
@@ -380,6 +380,22 @@
           </ul>
           <div class="nums"><span>36M births</span><span>200 HPC jobs</span><span>14&times; faster than MICE</span></div>
           <div class="foot"><a class="pill" href="https://github.com/SelormB/natality-mnar-lcem/blob/main/natality_final_report.pdf">Read report</a><a class="pill ghost" href="https://github.com/SelormB/natality-mnar-lcem">Code &amp; results</a></div>
+        </div>
+      </article>
+
+      <article class="paper c-plum wide">
+        <div class="band"></div>
+        <div class="body">
+          <span class="tag">Missing data · Nonparametric EM · Proteomics · GPU</span>
+          <h3>Sibling Peptides as Shadow Variables: Nonparametric Missing-Not-at-Random Inference for Label-Free Proteomics</h3>
+          <p>In mass-spectrometry proteomics, undetected peptides are usually the low-abundance ones, so standard fixes bias fold changes. This project uses the other peptides of the same protein as a shadow variable, proves when the fold change is identified without any parametric detection model, computes the nonparametric MLE by EM with a monotone detection curve, and runs the bootstrap on a GPU.</p>
+          <ul>
+            <li>On a 15-site plasma spike-in benchmark with known truth, error was about half that of the best standard imputation (0.13 vs 0.25 log2 units), smallest in 70 of 90 cells.</li>
+            <li>Nearly unbiased where complete-case analysis, minimum-value imputation, MinProb and QRILC were biased in a consistent direction.</li>
+            <li>GPU bootstrap 99&ndash;180 times faster than one CPU core with identical estimates; applied to a randomized mouse longevity study.</li>
+          </ul>
+          <div class="nums"><span>15 lab set-ups</span><span>6 methods compared</span><span>180&times; GPU speed-up</span></div>
+          <div class="foot"><a class="pill" href="https://github.com/SelormB/shadow-omics-mnar/blob/main/shadow_omics_final_report.pdf">Read report</a><a class="pill ghost" href="https://github.com/SelormB/shadow-omics-mnar">Code &amp; results</a></div>
         </div>
       </article>
 
@@ -500,6 +516,7 @@
     <div class="pubgroup">
       <h3 style="background:var(--indigo-s);color:var(--indigo)">In preparation</h3>
       <div class="pub">Buaka, S. (2026). <i>STAR: A Sensitivity-Analysis Framework for Off-Policy Evaluation When Mobile Health Rewards Are Missing Not at Random.</i><span class="m"><a href="https://github.com/SelormB/STAR-mnar-ope/blob/main/STAR_final_report.pdf">paper</a> · <a href="https://github.com/SelormB/STAR-mnar-ope">code</a></span></div>
+      <div class="pub">Buaka, S. (2026). <i>Sibling Peptides as Shadow Variables: Nonparametric Missing-Not-at-Random Inference for Label-Free Proteomics, with a GPU-Accelerated EM Validated on a 15-Site Spike-In Benchmark.</i><span class="m"><a href="https://github.com/SelormB/shadow-omics-mnar/blob/main/shadow_omics_final_report.pdf">report</a> · <a href="https://github.com/SelormB/shadow-omics-mnar">code</a></span></div>
       <div class="pub">Buaka, S. (2026). <i>Exponential Tilting in Latent-Class Multiple Imputation: Missing-Not-at-Random Sensitivity Analysis for Categorical Data at Census Scale.</i><span class="m"><a href="https://github.com/SelormB/natality-mnar-lcem/blob/main/natality_final_report.pdf">report</a> · <a href="https://github.com/SelormB/natality-mnar-lcem">code</a></span></div>
       <div class="pub">Merchant, W., Buaka, S., et al. (2026). <i>Machine Learning Methods for Structurally Complex Branching Survey Data.</i></div>
       <div class="pub">Powell, E., Buaka, S., &amp; Heacox, D. (2026). <i>The Weight of the Room: A Narrative Inquiry into the Perceived Culture of Strength Training Spaces Among Perimenopausal Women.</i></div>
