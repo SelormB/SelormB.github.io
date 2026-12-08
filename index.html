@@ -284,7 +284,7 @@
 
 <section id="research">
   <div class="wrap">
-    <div class="sec-head"><div class="kick" style="color:var(--teal)">Featured research</div><h2>Methods research</h2><p>Five sole-author statistical methods projects from 2026, all with open code; four have public preprints. They are developed and tested on large national datasets and on high-performance computing clusters.</p></div>
+    <div class="sec-head"><div class="kick" style="color:var(--teal)">Featured research</div><h2>Methods research</h2><p>Six sole-author statistical methods projects from 2026, all with open code; four have public preprints. They are developed and tested on large national datasets and on high-performance computing clusters.</p></div>
     <div class="feat">
 
       <article class="paper c-coral">
@@ -363,7 +363,23 @@
             <li>Applied to HeartSteps V1, with tipping-point analysis and worst-case bounds; EM matched direct maximum likelihood 25 to 100 times faster.</li>
           </ul>
           <div class="nums"><span>7,300 simulated trials</span><span>430 HPC jobs</span><span>2 clusters</span></div>
-          <div class="foot"><a class="pill" href="https://github.com/SelormB/STAR-mnar-ope/blob/main/paper/STAR_paper.pdf">Read paper</a><a class="pill ghost" href="https://github.com/SelormB/STAR-mnar-ope">Code &amp; results</a></div>
+          <div class="foot"><a class="pill" href="https://github.com/SelormB/STAR-mnar-ope/blob/main/STAR_final_report.pdf">Read paper</a><a class="pill ghost" href="https://github.com/SelormB/STAR-mnar-ope">Code &amp; results</a></div>
+        </div>
+      </article>
+
+      <article class="paper c-teal wide">
+        <div class="band"></div>
+        <div class="body">
+          <span class="tag">Missing data · EM algorithm · Causal inference · HPC</span>
+          <h3>Exponential Tilting in Latent-Class Multiple Imputation: Missing-Not-at-Random Sensitivity Analysis for Categorical Data at Census Scale</h3>
+          <p>Items on US birth certificates are often blank, and blanks go with higher preterm risk. This project fits an outcome-stratified latent-class model by SQUAREM-accelerated EM to every singleton US birth from 2016 to 2025, adds a missing-not-at-random exponential tilt (shown to be a logistic selection model that also requires reweighting the latent class), and uses it to test whether the benefit of quitting smoking in pregnancy survives missing data.</p>
+          <ul>
+            <li>36 million births compressed to 3 million response patterns; full fit in about 3.6 hours on one Alpine node.</li>
+            <li>In simulation (200 replicates, 8 scenarios), only the tilted imputation removed MNAR bias that complete-case analysis and MICE retained; it ran 14 times faster than MICE and matched MICE's accuracy in a real-data masking validation.</li>
+            <li>Among 2.4 million pre-pregnancy smokers, quitting lowered preterm risk by about 3 percentage points, stable across every MNAR scenario considered.</li>
+          </ul>
+          <div class="nums"><span>36M births</span><span>200 HPC jobs</span><span>14&times; faster than MICE</span></div>
+          <div class="foot"><a class="pill" href="https://github.com/SelormB/natality-mnar-lcem/blob/main/natality_final_report.pdf">Read report</a><a class="pill ghost" href="https://github.com/SelormB/natality-mnar-lcem">Code &amp; results</a></div>
         </div>
       </article>
 
@@ -483,7 +499,8 @@
 
     <div class="pubgroup">
       <h3 style="background:var(--indigo-s);color:var(--indigo)">In preparation</h3>
-      <div class="pub">Buaka, S. (2026). <i>STAR: A Sensitivity-Analysis Framework for Off-Policy Evaluation When Mobile Health Rewards Are Missing Not at Random.</i><span class="m"><a href="https://github.com/SelormB/STAR-mnar-ope/blob/main/paper/STAR_paper.pdf">paper</a> · <a href="https://github.com/SelormB/STAR-mnar-ope">code</a></span></div>
+      <div class="pub">Buaka, S. (2026). <i>STAR: A Sensitivity-Analysis Framework for Off-Policy Evaluation When Mobile Health Rewards Are Missing Not at Random.</i><span class="m"><a href="https://github.com/SelormB/STAR-mnar-ope/blob/main/STAR_final_report.pdf">paper</a> · <a href="https://github.com/SelormB/STAR-mnar-ope">code</a></span></div>
+      <div class="pub">Buaka, S. (2026). <i>Exponential Tilting in Latent-Class Multiple Imputation: Missing-Not-at-Random Sensitivity Analysis for Categorical Data at Census Scale.</i><span class="m"><a href="https://github.com/SelormB/natality-mnar-lcem/blob/main/natality_final_report.pdf">report</a> · <a href="https://github.com/SelormB/natality-mnar-lcem">code</a></span></div>
       <div class="pub">Merchant, W., Buaka, S., et al. (2026). <i>Machine Learning Methods for Structurally Complex Branching Survey Data.</i></div>
       <div class="pub">Powell, E., Buaka, S., &amp; Heacox, D. (2026). <i>The Weight of the Room: A Narrative Inquiry into the Perceived Culture of Strength Training Spaces Among Perimenopausal Women.</i></div>
     </div>
