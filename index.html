@@ -284,7 +284,7 @@
 
 <section id="research">
   <div class="wrap">
-    <div class="sec-head"><div class="kick" style="color:var(--teal)">Featured research</div><h2>Methods research</h2><p>Seven sole-author statistical methods projects from 2026, all with open code; four have public preprints. They are developed and tested on large national datasets and on high-performance computing clusters.</p></div>
+    <div class="sec-head"><div class="kick" style="color:var(--teal)">Featured research</div><h2>Methods research</h2><p>Eight sole-author statistical methods projects from 2026, all with open code; four have public preprints. They are developed and tested on large national datasets and on high-performance computing clusters.</p></div>
     <div class="feat">
 
       <article class="paper c-coral">
@@ -396,6 +396,22 @@
           </ul>
           <div class="nums"><span>15 lab set-ups</span><span>6 methods compared</span><span>180&times; GPU speed-up</span></div>
           <div class="foot"><a class="pill" href="https://github.com/SelormB/shadow-omics-mnar/blob/main/shadow_omics_final_report.pdf">Read report</a><a class="pill ghost" href="https://github.com/SelormB/shadow-omics-mnar">Code &amp; results</a></div>
+        </div>
+      </article>
+
+      <article class="paper c-teal wide">
+        <div class="band"></div>
+        <div class="body">
+          <span class="tag">Cancer genomics · Missing data · Hidden Markov model · GPU</span>
+          <h3>Probe Failure on Tumor DNA Methylation Arrays Tracks Copy-Number Loss: Raw-Signal Imputation, and When Not to Impute</h3>
+          <p>TCGA methylation arrays have missing values where a probe's signal could not be told apart from background. Using 887 head and neck and lung tumors, a GPU hidden Markov model of copy number fitted from raw array intensities measures how probe failure follows tumor copy number, and a measurement-error imputation recovers the missing values from the raw signal.</p>
+          <ul>
+            <li>Probe failure rises steadily from amplifications to deep losses in both cancers, up to 11 times higher at CDKN2A in tumors that lost it.</li>
+            <li>Raw-signal imputation had 30&ndash;40% lower error than k-nearest-neighbour imputation; modelling copy number added nothing, which the paper reports.</li>
+            <li>Recommendation: treat failed probes in deep deletions as structurally missing rather than imputing them.</li>
+          </ul>
+          <div class="nums"><span>887 tumors</span><span>409K probes</span><span>2 cancers</span></div>
+          <div class="foot"><a class="pill" href="https://github.com/SelormB/methylation-probe-failure/blob/main/methylation_final_report.pdf">Read report</a><a class="pill ghost" href="https://github.com/SelormB/methylation-probe-failure">Code &amp; results</a></div>
         </div>
       </article>
 
@@ -516,6 +532,7 @@
     <div class="pubgroup">
       <h3 style="background:var(--indigo-s);color:var(--indigo)">In preparation</h3>
       <div class="pub">Buaka, S. (2026). <i>STAR: A Sensitivity-Analysis Framework for Off-Policy Evaluation When Mobile Health Rewards Are Missing Not at Random.</i><span class="m"><a href="https://github.com/SelormB/STAR-mnar-ope/blob/main/STAR_final_report.pdf">paper</a> · <a href="https://github.com/SelormB/STAR-mnar-ope">code</a></span></div>
+      <div class="pub">Buaka, S. (2026). <i>Probe Failure on Tumor DNA Methylation Arrays Tracks Copy-Number Loss: Raw-Signal Imputation, and When Not to Impute.</i><span class="m"><a href="https://github.com/SelormB/methylation-probe-failure/blob/main/methylation_final_report.pdf">report</a> · <a href="https://github.com/SelormB/methylation-probe-failure">code</a></span></div>
       <div class="pub">Buaka, S. (2026). <i>Sibling Peptides as Shadow Variables: Nonparametric Missing-Not-at-Random Inference for Label-Free Proteomics, with a GPU-Accelerated EM Validated on a 15-Site Spike-In Benchmark.</i><span class="m"><a href="https://github.com/SelormB/shadow-omics-mnar/blob/main/shadow_omics_final_report.pdf">report</a> · <a href="https://github.com/SelormB/shadow-omics-mnar">code</a></span></div>
       <div class="pub">Buaka, S. (2026). <i>Exponential Tilting in Latent-Class Multiple Imputation: Missing-Not-at-Random Sensitivity Analysis for Categorical Data at Census Scale.</i><span class="m"><a href="https://github.com/SelormB/natality-mnar-lcem/blob/main/natality_final_report.pdf">report</a> · <a href="https://github.com/SelormB/natality-mnar-lcem">code</a></span></div>
       <div class="pub">Merchant, W., Buaka, S., et al. (2026). <i>Machine Learning Methods for Structurally Complex Branching Survey Data.</i></div>
