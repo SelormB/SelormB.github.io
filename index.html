@@ -284,7 +284,7 @@
 
 <section id="research">
   <div class="wrap">
-    <div class="sec-head"><div class="kick" style="color:var(--teal)">Featured research</div><h2>Methods research</h2><p>Eight sole-author statistical methods projects from 2026, all with open code; four have public preprints. They are developed and tested on large national datasets and on high-performance computing clusters.</p></div>
+    <div class="sec-head"><div class="kick" style="color:var(--teal)">Featured research</div><h2>Methods research</h2><p>Nine sole-author statistical methods projects from 2026, all with open code; four have public preprints. They are developed and tested on large national datasets and on high-performance computing clusters.</p></div>
     <div class="feat">
 
       <article class="paper c-coral">
@@ -415,6 +415,22 @@
         </div>
       </article>
 
+      <article class="paper c-plum wide">
+        <div class="band"></div>
+        <div class="body">
+          <span class="tag">Missing data · EM algorithm · Environmental epidemiology · HPC</span>
+          <h3>Recovering Suppressed CDC WONDER Death Counts in Exposure&ndash;Response Analysis: An EM Algorithm Applied to Wildfire Smoke in Colorado and Utah</h3>
+          <p>CDC WONDER hides county death counts between 1 and 9, which removed 46% of county-months in this study. An EM algorithm treats each hidden count as an integer from 1 to 9 constrained by published annual totals, with multiple imputation carrying both count and smoke-exposure uncertainty. It is tested in a simulation built on the real design and applied to wildfire smoke and respiratory deaths in all 93 Colorado and Utah counties, 2006&ndash;2025.</p>
+          <ul>
+            <li>Dropping hidden months shrank a true smoke effect by 6% and setting them to 5 by 9%, with poor interval coverage; the EM was unbiased with near-nominal coverage.</li>
+            <li>A buffered cross-validation showed satellite smoke plumes did not improve on monitor interpolation for counties far from monitors.</li>
+            <li>After temperature adjustment, no detectable association between monthly smoke and respiratory deaths.</li>
+          </ul>
+          <div class="nums"><span>22,320 county-months</span><span>46% suppressed</span><span>200-replicate simulation</span></div>
+          <div class="foot"><a class="pill" href="https://github.com/SelormB/wildfire-wonder-suppression/blob/main/wildfire_final_report.pdf">Read report</a><a class="pill ghost" href="https://github.com/SelormB/wildfire-wonder-suppression">Code &amp; results</a></div>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
@@ -532,6 +548,7 @@
     <div class="pubgroup">
       <h3 style="background:var(--indigo-s);color:var(--indigo)">In preparation</h3>
       <div class="pub">Buaka, S. (2026). <i>STAR: A Sensitivity-Analysis Framework for Off-Policy Evaluation When Mobile Health Rewards Are Missing Not at Random.</i><span class="m"><a href="https://github.com/SelormB/STAR-mnar-ope/blob/main/STAR_final_report.pdf">paper</a> · <a href="https://github.com/SelormB/STAR-mnar-ope">code</a></span></div>
+      <div class="pub">Buaka, S. (2026). <i>Recovering Suppressed CDC WONDER Death Counts in Exposure&ndash;Response Analysis: An EM Algorithm with Annual-Total Constraints, Evaluated on a Real Design and Applied to Wildfire Smoke in Colorado and Utah.</i><span class="m"><a href="https://github.com/SelormB/wildfire-wonder-suppression/blob/main/wildfire_final_report.pdf">report</a> · <a href="https://github.com/SelormB/wildfire-wonder-suppression">code</a></span></div>
       <div class="pub">Buaka, S. (2026). <i>Probe Failure on Tumor DNA Methylation Arrays Tracks Copy-Number Loss: Raw-Signal Imputation, and When Not to Impute.</i><span class="m"><a href="https://github.com/SelormB/methylation-probe-failure/blob/main/methylation_final_report.pdf">report</a> · <a href="https://github.com/SelormB/methylation-probe-failure">code</a></span></div>
       <div class="pub">Buaka, S. (2026). <i>Sibling Peptides as Shadow Variables: Nonparametric Missing-Not-at-Random Inference for Label-Free Proteomics, with a GPU-Accelerated EM Validated on a 15-Site Spike-In Benchmark.</i><span class="m"><a href="https://github.com/SelormB/shadow-omics-mnar/blob/main/shadow_omics_final_report.pdf">report</a> · <a href="https://github.com/SelormB/shadow-omics-mnar">code</a></span></div>
       <div class="pub">Buaka, S. (2026). <i>Exponential Tilting in Latent-Class Multiple Imputation: Missing-Not-at-Random Sensitivity Analysis for Categorical Data at Census Scale.</i><span class="m"><a href="https://github.com/SelormB/natality-mnar-lcem/blob/main/natality_final_report.pdf">report</a> · <a href="https://github.com/SelormB/natality-mnar-lcem">code</a></span></div>
